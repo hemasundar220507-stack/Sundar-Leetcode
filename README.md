@@ -9,6 +9,7 @@
 | [0455-assign-cookies](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/0605-can-place-flowers) |
 | [0976-largest-perimeter-triangle](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/0976-largest-perimeter-triangle) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
@@ -32,6 +33,7 @@
 | [0976-largest-perimeter-triangle](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1903-largest-odd-number-in-string](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
@@ -49,6 +51,7 @@
 | ------- |
 | [0455-assign-cookies](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/0455-assign-cookies) |
 | [0976-largest-perimeter-triangle](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/0976-largest-perimeter-triangle) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
@@ -94,4 +97,8 @@
 |  |
 | ------- |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+## Counting Sort
+|  |
+| ------- |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 <!---LeetCode Topics End-->
