@@ -8,6 +8,7 @@
 | [0055-jump-game](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/0455-assign-cookies) |
 | [0976-largest-perimeter-triangle](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/0976-largest-perimeter-triangle) |
+| [2383-minimum-hours-of-training-to-win-a-competition](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2383-minimum-hours-of-training-to-win-a-competition) |
 ## Binary Search
 |  |
 | ------- |
@@ -23,6 +24,7 @@
 | [0409-longest-palindrome](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/0455-assign-cookies) |
 | [0976-largest-perimeter-triangle](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/0976-largest-perimeter-triangle) |
+| [2383-minimum-hours-of-training-to-win-a-competition](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2383-minimum-hours-of-training-to-win-a-competition) |
 ## Two Pointers
 |  |
 | ------- |
