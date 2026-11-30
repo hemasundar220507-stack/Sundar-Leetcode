@@ -10,6 +10,7 @@
 | [0976-largest-perimeter-triangle](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2383-minimum-hours-of-training-to-win-a-competition](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2383-minimum-hours-of-training-to-win-a-competition) |
 | [3745-maximize-expression-of-three-elements](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/3745-maximize-expression-of-three-elements) |
 ## Binary Search
@@ -29,6 +30,7 @@
 | [0976-largest-perimeter-triangle](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2383-minimum-hours-of-training-to-win-a-competition](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2383-minimum-hours-of-training-to-win-a-competition) |
 | [2591-distribute-money-to-maximum-children](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2591-distribute-money-to-maximum-children) |
 | [3745-maximize-expression-of-three-elements](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/3745-maximize-expression-of-three-elements) |
@@ -42,6 +44,7 @@
 | [0455-assign-cookies](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/0455-assign-cookies) |
 | [0976-largest-perimeter-triangle](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [3745-maximize-expression-of-three-elements](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/3745-maximize-expression-of-three-elements) |
 ## Quicksort
 |  |
@@ -52,6 +55,7 @@
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/0409-longest-palindrome) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## String
 |  |
 | ------- |
@@ -70,4 +74,12 @@
 |  |
 | ------- |
 | [3745-maximize-expression-of-three-elements](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/3745-maximize-expression-of-three-elements) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+## Simulation
+|  |
+| ------- |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/hemasundar220507-stack/Sundar-Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 <!---LeetCode Topics End-->
